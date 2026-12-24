@@ -56,9 +56,9 @@ I hope you always know that you don't have to do anything special to be special 
 Today I hope you get spoiled with love, laughter, cake, and all your favourite things. Please never stop being your adorable self.
 
 — Neville`],
-["30 November — Our First Kiss",`Teena,
+["30 November — Our First date",`Teena,
 
-30 November 2025 will always have its own little place in our story. It was the day of our first kiss, and it became one of those memories that feels special simply because it belongs to us.
+30 November 2025 will always have its own little place in our story. It was the day of our first date, and it became one of those memories that feels special simply because it belongs to us.
 
 It was a new little chapter, a moment that made our story feel even more ours. When I look back at November, I feel grateful for all the small moments that brought us from that first meeting to the memories we have now.
 
@@ -106,7 +106,7 @@ Today is all about YOU. I hope you laugh until your cheeks hurt, eat something d
 
 I made this little website because I wanted to give you something different — a tiny place where some of our favourite moments can live, where you can open each memory and find a few words waiting for you.
 
-From 17 November 2025 at 4:38 PM to every second ticking right now, I'm grateful for the story we've been writing. The first meeting, our first kiss, the bowling date, and all the small moments in between — they're part of our little collection.
+From 17 November 2025 at 4:38 PM to every second ticking right now, I'm grateful for the story we've been writing. The first meeting, our first date, the bowling date, and all the small moments in between — they're part of our little collection.
 
 I hope this new year of your life is full of happiness, confidence, exciting adventures, good surprises, and everything your heart is wishing for.
 
@@ -117,7 +117,7 @@ Happy birthday, Teena. 💗
 With love,
 Neville`]
 ];
-const items=[["The beginning","17 Nov 2025 · 4:38 PM","memory-1.jpg"],["My favourite girl","All the little things","memory-2.jpg"],["Our first kiss","30 November 2025","memory-3.jpg"],["The bowling date","That priceless reaction","memory-4.jpg"],["A little appreciation","Things I don't always say","memory-5.jpg"],["More adventures","A thousand more memories","memory-6.jpg"],["Your birthday","The happiest letter","memory-7.jpg"]];
+const items=[["The beginning","17 Nov 2025 · 4:38 PM","memory-1.jpg"],["My favourite girl","All the little things","memory-2.jpg"],["Our first date","30 November 2025","memory-3.jpg"],["The bowling date","That priceless reaction","memory-4.jpg"],["A little appreciation","Things I don't always say","memory-5.jpg"],["More adventures","A thousand more memories","memory-6.jpg"],["Your birthday","The happiest letter","memory-7.jpg"]];
 const gallery=document.getElementById('gallery');
 items.forEach((m,i)=>{let c=document.createElement('article');c.className='memory';c.style.setProperty('--tilt',[-1.3,1.1,-.7,1.5,-1,.8,-1.2][i]+'deg');let im=document.createElement('img');im.src='photos/'+m[2];im.alt=m[0];c.append(im);let h=document.createElement('h3');h.textContent=m[0];c.append(h);let p=document.createElement('p');p.textContent=m[1];c.append(p);let b=document.createElement('button');b.className='open';b.textContent='Open your letter 💌';b.onclick=()=>openLetter(i);c.append(b);gallery.append(c)});
 function openLetter(i){document.getElementById('letterTitle').textContent=letters[i][0];let box=document.getElementById('letterText');box.replaceChildren();letters[i][1].split('\n\n').forEach(t=>{let p=document.createElement('p');p.textContent=t;box.append(p)});document.getElementById('modal').classList.add('show')}
