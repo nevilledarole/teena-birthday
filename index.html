@@ -1,128 +1,683 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffe8f1"><title>For Teena, with love ♡</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Teena 💗</title>
+
 <style>
-:root{--pink:#e978a5;--deep:#b65380;--ink:#75445b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fff9fc,#ffe7f0 55%,#fff1f7);color:var(--ink);font-family:Georgia,serif;overflow-x:hidden}
-button{font:inherit;cursor:pointer}.floaties{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.floaties i{position:absolute;bottom:-35px;color:#e77aa6;opacity:.42;animation:float 15s linear infinite;font-style:normal}@keyframes float{to{transform:translateY(-115vh) rotate(45deg);opacity:0}}
-main{position:relative;z-index:1}.hero{min-height:100svh;display:grid;place-items:center;padding:22px}.hero-card{width:min(760px,100%);padding:clamp(30px,7vw,68px) 24px;text-align:center;border:2px solid #fff;border-radius:36px;background:#ffffffd9;box-shadow:0 20px 70px #b95a8430;backdrop-filter:blur(12px)}
-.bow{font-size:3.5rem;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
-.eyebrow{text-transform:uppercase;letter-spacing:.2em;font:12px Arial,sans-serif;color:#c16a8d}.hero h1{font-size:clamp(2.8rem,9vw,5.7rem);font-weight:normal;line-height:1.03;color:#bd5b86;margin:18px 0}.hero h1 em{color:#f080ac}.hero p{font:16px/1.8 Arial,sans-serif;max-width:540px;margin:0 auto 25px;color:#87566d}
-.btn{border:0;border-radius:999px;padding:15px 25px;color:white;background:linear-gradient(120deg,#f58ab4,#dc6195);box-shadow:0 10px 24px #d45c913d;transition:.25s}.btn:hover{transform:translateY(-3px)}.hint{font:12px/1.6 Arial,sans-serif;color:#a8788c;margin-top:15px}
-section{max-width:1100px;margin:auto;padding:65px 18px}.heading{text-align:center;font-size:clamp(2rem,5vw,3.2rem);font-weight:normal;color:#b85883;margin:0 0 12px}.intro{text-align:center;font:15px/1.8 Arial,sans-serif;color:#94677b;max-width:650px;margin:0 auto 32px}
-.timer-card{max-width:790px;margin:0 auto 42px;padding:24px;border-radius:28px;background:#ffffffd9;box-shadow:0 16px 50px #b95a8424;text-align:center;border:1px solid white}.timer-label{font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#bd6a8c}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:17px}.unit{background:#fff0f6;border-radius:17px;padding:14px 4px}.unit strong{display:block;font:bold clamp(1.4rem,4vw,2.2rem) Arial,sans-serif;color:#bd5b86;font-variant-numeric:tabular-nums}.unit span{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#a76c84}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.memory{padding:12px 12px 17px;background:white;border-radius:18px;box-shadow:0 14px 38px #b95a8428;transform:rotate(var(--tilt));transition:.3s}.memory:hover{transform:translateY(-7px) rotate(0);box-shadow:0 20px 50px #b95a8440}.memory img{display:block;width:100%;aspect-ratio:4/4.7;object-fit:cover;border-radius:11px}.memory h3{font-size:1.2rem;font-weight:normal;color:#b85883;margin:13px 4px 5px}.memory p{font:12px Arial,sans-serif;color:#a27689;margin:0 4px}.open{margin:13px 4px 0;border:0;border-radius:30px;background:#ffedf5;color:#ad527d;padding:10px 14px;font:13px Arial,sans-serif}
-.endcard{text-align:center;background:linear-gradient(135deg,#fff5fa,#ffdce9);border:2px solid white;border-radius:30px;padding:36px 22px;box-shadow:0 16px 50px #b95a8424}.endcard h2{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:normal;color:#bd5b86;margin:12px}.endcard p{font:15px/1.9 Arial,sans-serif;max-width:650px;margin:15px auto;color:#87566d}
-footer{text-align:center;padding:45px 15px 85px;color:#a16d83;font:13px Arial,sans-serif}
-.modal{position:fixed;inset:0;z-index:10;background:#5c294477;backdrop-filter:blur(7px);display:none;place-items:center;padding:16px}.modal.show{display:grid;animation:fade .25s}@keyframes fade{from{opacity:0}to{opacity:1}}.letter{width:min(700px,100%);max-height:88svh;overflow:auto;background:repeating-linear-gradient(#fffafd,#fffafd 31px,#f9e4ed 32px);border:9px solid white;border-radius:24px;padding:clamp(22px,5vw,44px);box-shadow:0 25px 80px #40172d55}.close{float:right;border:0;border-radius:50%;width:38px;height:38px;background:#ffe5ef;color:#a94c77;font-size:22px}.letter small{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:#c06b91}.letter h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:normal;color:#b85883;margin:12px 0 20px}.letter p{font:15px/1.95 Arial,sans-serif;color:#80556a;white-space:pre-line}
-@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr);gap:14px}.memory{padding:9px 9px 14px}.memory h3{font-size:1.05rem}.timer{gap:6px}.unit{padding:12px 2px}}
-</style></head><body>
-<div class="floaties" id="floaties"></div><main>
-<header class="hero"><div class="hero-card"><div class="bow">🎀</div><div class="eyebrow">A tiny world made just for you</div>
-<h1>Happy Birthday,<br><em>Teena</em> 💗</h1>
-<p>For Teena Tony Fernandes — seven little memories, seven letters, and one very big wish for your happiness. Made with love, by Neville.</p>
-<div class="hint">Tap to begin your surprise ♡</div>
-<section id="story" hidden><h2 class="heading">Our little memory book</h2><p class="intro">Tap each picture to open the letter hidden inside. Every one holds a little piece of our story. ♡</p>
-<div class="timer-card"><div class="timer-label">Our time together · Since 17 November 2025, 4:38 PM (IST)</div><div class="timer">
-<div class="unit"><strong id="days">0</strong><span>Days</span></div><div class="unit"><strong id="hours">00</strong><span>Hours</span></div><div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div><div class="unit"><strong id="seconds">00</strong><span>Seconds</span></div></div><div class="hint">Every second adds another tiny moment to our story.</div></div>
-<div class="grid" id="gallery"></div></section>
-<section id="last" hidden><div class="endcard"><div style="font-size:3rem">🎂💐✨</div><div class="eyebrow">One last thing, birthday girl</div><h2>Happiest Birthday, my Teena!</h2>
-<p>I hope this year gives you endless reasons to smile, new adventures, lovely surprises, and all the happiness you deserve. From our first meeting at Fr. Agnel to every little moment since, I'm grateful our paths crossed.</p>
-<p><b>Keep smiling, keep being your adorable self. With love, Neville. 💗</b></p><button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Visit our memories again ↻</button></div></section>
-<footer id="footer" hidden>♡ made with lots of love · Neville for Teena ♡</footer></main>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-<div class="modal" id="modal"><article class="letter"><button class="close" id="close">×</button><small>A little letter for Teena · with love</small><h2 id="letterTitle"></h2><div id="letterText"></div></article></div>
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #fff0f5, #ffe0ec, #fff5f8);
+  color: #713b55;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.85);
+  border: 1px solid #ffd0e0;
+  border-radius: 28px;
+  padding: 45px 25px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 12px 40px rgba(190,90,130,0.15);
+  animation: appear 1.2s ease;
+}
+
+.bow {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #c06a91;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  line-height: 1.15;
+  color: #a94f79;
+  margin-bottom: 20px;
+}
+
+h1 em {
+  color: #e47da7;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.hero-card p {
+  max-width: 520px;
+  margin: 0 auto 25px;
+}
+
+.btn {
+  border: none;
+  background: #df83a8;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #e8b1c8;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #c96791;
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #b87996;
+}
+
+section {
+  padding: 65px 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.section-title {
+  font-size: 35px;
+  color: #ad5a80;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  margin-bottom: 35px;
+  color: #a66b85;
+}
+
+.timer-card {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px rgba(190,90,130,0.12);
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.time-box {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 15px 5px;
+}
+
+.time-box strong {
+  display: block;
+  font-size: 25px;
+  color: #c45f8b;
+}
+
+.time-box span {
+  font-size: 12px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.memory {
+  background: white;
+  border-radius: 20px;
+  padding: 12px;
+  cursor: pointer;
+  box-shadow: 0 7px 22px rgba(190,90,130,0.13);
+  transition: 0.3s;
+}
+
+.memory:hover {
+  transform: translateY(-6px);
+}
+
+.memory img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.memory h3 {
+  color: #b85d85;
+  margin: 13px 0 5px;
+}
+
+.memory small {
+  color: #b58a9d;
+}
+
+.letter-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(70,30,50,0.65);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.letter-content {
+  background: #fff8fb;
+  border-radius: 24px;
+  padding: 35px 25px;
+  max-width: 550px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  text-align: left;
+  animation: appear 0.4s ease;
+}
+
+.letter-content h2 {
+  color: #bd628b;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.letter-content p {
+  white-space: pre-line;
+  color: #795064;
+}
+
+.close-btn {
+  display: block;
+  margin: 25px auto 0;
+  border: none;
+  border-radius: 25px;
+  background: #df83a8;
+  color: white;
+  padding: 11px 25px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.last-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 40px 25px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(190,90,130,0.12);
+}
+
+.last-card h2 {
+  color: #c05e89;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+footer {
+  padding: 30px 15px;
+  color: #b87996;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  font-size: 20px;
+  opacity: 0.6;
+  pointer-events: none;
+  animation: floatUp 7s linear infinite;
+  z-index: 0;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .timer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .memory img {
+    height: 220px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING SCREEN -->
+<header class="hero">
+  <div class="hero-card">
+    <div class="bow">🎀</div>
+    <div class="eyebrow">A tiny world made just for you</div>
+
+    <h1>Happy Birthday,<br><em>Teena</em> 💗</h1>
+
+    <p>
+      For Teena Tony Fernandes — seven little memories,
+      seven letters, and one very big wish for your happiness.
+      Made with love, by Neville.
+    </p>
+
+    <button class="btn" id="begin">
+      Open your little surprise 💌
+    </button>
+
+    <div class="hint">Tap to begin your surprise ♡</div>
+  </div>
+</header>
+
+<!-- OUR STORY -->
+<section id="story" hidden>
+
+  <h2 class="section-title">Our Little Story 💕</h2>
+
+  <p class="section-subtitle">
+    Some moments become memories. Some memories become everything.
+  </p>
+
+  <div class="timer-card">
+    <h3>Since our journey began...</h3>
+    <p>17 November 2025 · 4:38 PM</p>
+
+    <div class="timer">
+
+      <div class="time-box">
+        <strong id="days">0</strong>
+        <span>Days</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="hours">0</strong>
+        <span>Hours</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="minutes">0</strong>
+        <span>Minutes</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="seconds">0</strong>
+        <span>Seconds</span>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="memories" hidden>
+
+  <h2 class="section-title">Seven Little Memories 📸</h2>
+
+  <p class="section-subtitle">
+    Tap each picture to open its little letter.
+  </p>
+
+  <div class="gallery">
+
+    <div class="memory" data-letter="0">
+      <img src="photos/memory-1.jpg" alt="Memory one">
+      <h3>Our Beginning 🎀</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="1">
+      <img src="photos/memory-2.jpg" alt="Memory two">
+      <h3>A Happy Moment 🌷</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="2">
+      <img src="photos/memory-3.jpg" alt="Memory three">
+      <h3>Little Things 💗</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="3">
+      <img src="photos/memory-4.jpg" alt="Memory four">
+      <h3>Our Special Day ✨</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="4">
+      <img src="photos/memory-5.jpg" alt="Memory five">
+      <h3>One for the Heart 💌</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="5">
+      <img src="photos/memory-6.jpg" alt="Memory six">
+      <h3>Always Remember 🌸</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+    <div class="memory" data-letter="6">
+      <img src="photos/memory-7.jpg" alt="Memory seven">
+      <h3>My Birthday Wish 🎂</h3>
+      <small>Open your letter ♡</small>
+    </div>
+
+  </div>
+</section>
+
+<!-- LETTER POPUP -->
+<div class="letter-modal" id="letterModal">
+
+  <div class="letter-content">
+
+    <h2 id="letterTitle">A Little Letter 💗</h2>
+
+    <p id="letterText"></p>
+
+    <button class="close-btn" id="closeLetter">
+      Close ♡
+    </button>
+
+  </div>
+</div>
+
+<!-- FINAL MESSAGE -->
+<section id="last" hidden>
+
+  <div class="last-card">
+
+    <div style="font-size:45px;margin-bottom:15px;">
+      🎂💗🎀
+    </div>
+
+    <h2>One Last Little Wish</h2>
+
+    <p>
+      Happy Birthday, Teena!
+
+      I hope this new year of your life brings you countless
+      reasons to smile, beautiful opportunities, peaceful days,
+      and memories that you will always treasure.
+
+      Thank you for being part of my story and for all the
+      little moments that have made it special.
+
+      No matter how many birthdays pass, I hope you always
+      remember how much happiness you deserve.
+
+      Keep being your wonderful self.
+
+      With love,
+      Neville 💗
+    </p>
+
+  </div>
+
+</section>
+
+<footer id="footer" hidden>
+  Made with love, just for Teena ♡
+  <br>
+  17 November 2025 · Our little beginning
+</footer>
+
 <script>
-const letters=[
-["The Day Our Story Began",`Teena,
 
-17 November 2025, 4:38 in the afternoon. Fr. Agnel College. That's the timestamp I want to keep in a tiny glass bottle forever.
+// SEVEN LETTERS
+const letters = [
 
-Out of all the ordinary college days, that one became the beginning of something so special. I didn't know that meeting you would give me so many moments to look back on, so many reasons to smile, and a person who would become such an important part of my days.
+{
+  title: "Our Beginning 🎀",
+  text: `17 November 2025, 4:38 PM.
 
-I love that our story has a place and a time where I can point and say: that was the beginning. If I could go back and visit one ordinary afternoon that turned extraordinary, it would be that one.
+Who would have thought that meeting at Fr. Agnel College
+would become such a special memory?
 
-I'm so glad I met you, Teena. And I'm even happier that our story kept going.
+That moment became the beginning of a new chapter.
+A date and time I never want to forget.
 
-— Neville`],
-["The Little Things About You",`My Teena,
+Here's to the little beginning that gave us so many
+memories to look back on. 💗`
+},
 
-You are genuinely one of the cutest parts of my world. It's not just one big thing; it's all the little things that make you you. Your expressions, your smile, your reactions, and the way even a normal day can become a happy memory when you're around.
+{
+  title: "A Happy Moment 🌷",
+  text: `Some moments don't need a big celebration.
 
-I hope you always know that you don't have to do anything special to be special to me. You can be silly, quiet, excited, sleepy, dramatic, or completely random — all those little versions of you make our memories feel like ours.
+Sometimes a simple conversation, a silly joke,
+or just spending time together is enough to make
+an ordinary day feel special.
 
-Today I hope you get spoiled with love, laughter, cake, and all your favourite things. Please never stop being your adorable self.
+I hope we always make room for those little happy
+moments and remember to appreciate them. ♡`
+},
 
-— Neville`],
-["30 November — Our First date",`Teena,
+{
+  title: "The Little Things 💗",
+  text: `It's often the little things that make memories
+so meaningful.
 
-30 November 2025 will always have its own little place in our story. It was the day of our first date, and it became one of those memories that feels special simply because it belongs to us.
+The conversations, the laughter, the unexpected
+moments, and all the things that might seem small
+but stay in our minds.
 
-It was a new little chapter, a moment that made our story feel even more ours. When I look back at November, I feel grateful for all the small moments that brought us from that first meeting to the memories we have now.
+I hope we never stop appreciating the little things.`
+},
 
-I hope we keep collecting moments that make us pause, smile, and think: I'm glad this happened with you.
+{
+  title: "30 November ✨",
+  text: `30 November 2025.
 
-A little date, a little memory, a big place in my heart.
+Another date that became special in our story.
 
-— Neville`],
-["The Bowling Date 🎳",`TEENAAAA!
+Some dates are just numbers on a calendar.
+Others become memories we carry with us.
 
-I have to talk about the bowling date because that memory makes me so happy. We went bowling, I won a prize for you, and your reaction was honestly priceless.
+This is one of those dates for me.
 
-The prize itself was one thing, but seeing how happy and excited you were made the whole moment so much better. That's what I remember most — not just winning, but getting to share that little win with you.
+A little reminder of how many beautiful moments
+can come from one journey. 💕`
+},
 
-If I could replay that moment, I absolutely would. It was such a simple outing, but somehow it became one of my favourite memories with you.
+{
+  title: "Our Bowling Memory 🎳",
+  text: `I'll always remember our bowling memory!
 
-And for the record, I may have won the prize that day, but I think I got the better reward: that reaction of yours. 💗
+Especially winning that little prize for you.
 
-— Neville`],
-["Things I Don't Always Say",`My dear Teena,
+It wasn't really about the game or the prize.
+It was about sharing that moment and having
+something fun to remember together.
 
-Sometimes the people who matter most deserve more than a quick “I appreciate you.” So here's a reminder: you matter to me, and the memories we make mean a lot.
+I hope we make many more memories like that.`
+},
 
-I know every day won't be perfect. There will be busy days, confusing days, and moments when words don't come out quite right. I hope we keep making space for kindness, patience, honest conversations, and laughter.
+{
+  title: "A Letter for You 💌",
+  text: `Teena,
 
-Thank you for the smiles, the little moments, and for being part of this chapter of my life. I hope you feel celebrated not only today, but on all the ordinary days too.
+I hope you always know that you deserve happiness,
+kindness, encouragement, and all the good things
+life has to offer.
 
-You deserve gentleness, joy, and so many good things.
+I hope you keep chasing your dreams and finding
+reasons to be proud of yourself.
 
-— Neville`],
-["A Thousand More Memories",`Teena,
+Never forget how much your happiness matters.`
+},
 
-I hope we get to collect a thousand more memories. More silly jokes, more outings, more photos that make us laugh, more unexpected little wins, and more moments that become favourite memories without us even noticing.
+{
+  title: "Your Birthday Wish 🎂",
+  text: `And finally, happy birthday once again!
 
-I hope we keep cheering each other on, trying new things, learning together, and celebrating each other's happy moments.
+I hope this year is filled with laughter,
+new experiences, exciting opportunities,
+and moments that make you genuinely happy.
 
-One day we'll look back at this little website and remember how it all started — with a meeting at Fr. Agnel College and a timestamp that became important to us.
+May you achieve the things you dream about
+and always find reasons to smile.
 
-Here's to the next page, the next adventure, and all the lovely little things still waiting for us.
+Have the most beautiful birthday, Teena. 💗
 
-— Neville`],
-["Happiest Birthday, My Teena! 🎂",`HAPPIEST BIRTHDAY, TEENAAAA! 🎂🎀
+From Neville ♡`
+}
 
-Today is all about YOU. I hope you laugh until your cheeks hurt, eat something delicious, get the sweetest surprises, and make memories that you'll carry with you for a long, long time.
-
-I made this little website because I wanted to give you something different — a tiny place where some of our favourite moments can live, where you can open each memory and find a few words waiting for you.
-
-From 17 November 2025 at 4:38 PM to every second ticking right now, I'm grateful for the story we've been writing. The first meeting, our first date, the bowling date, and all the small moments in between — they're part of our little collection.
-
-I hope this new year of your life is full of happiness, confidence, exciting adventures, good surprises, and everything your heart is wishing for.
-
-Keep smiling, keep being your cute self, and never forget that you deserve the happiest birthday.
-
-Happy birthday, Teena. 💗
-
-With love,
-Neville`]
 ];
-const items=[["The beginning","17 Nov 2025 · 4:38 PM","memory-1.jpg"],["My favourite girl","All the little things","memory-2.jpg"],["Our first date","30 November 2025","memory-3.jpg"],["The bowling date","That priceless reaction","memory-4.jpg"],["A little appreciation","Things I don't always say","memory-5.jpg"],["More adventures","A thousand more memories","memory-6.jpg"],["Your birthday","The happiest letter","memory-7.jpg"]];
-const gallery=document.getElementById('gallery');
-items.forEach((m,i)=>{let c=document.createElement('article');c.className='memory';c.style.setProperty('--tilt',[-1.3,1.1,-.7,1.5,-1,.8,-1.2][i]+'deg');let im=document.createElement('img');im.src='photos/'+m[2];im.alt=m[0];c.append(im);let h=document.createElement('h3');h.textContent=m[0];c.append(h);let p=document.createElement('p');p.textContent=m[1];c.append(p);let b=document.createElement('button');b.className='open';b.textContent='Open your letter 💌';b.onclick=()=>openLetter(i);c.append(b);gallery.append(c)});
-function openLetter(i){document.getElementById('letterTitle').textContent=letters[i][0];let box=document.getElementById('letterText');box.replaceChildren();letters[i][1].split('\n\n').forEach(t=>{let p=document.createElement('p');p.textContent=t;box.append(p)});document.getElementById('modal').classList.add('show')}
-function closeLetter(){document.getElementById('modal').classList.remove('show')}document.getElementById('close').onclick=closeLetter;document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeLetter()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLetter()});
-const start=new Date('2025-11-17T16:38:00+05:30').getTime();function tick(){let t=Math.max(0,Date.now()-start),d=Math.floor(t/86400000);t%=86400000;document.getElementById('days').textContent=d.toLocaleString('en-IN');document.getElementById('hours').textContent=String(Math.floor(t/3600000)).padStart(2,'0');t%=3600000;document.getElementById('minutes').textContent=String(Math.floor(t/60000)).padStart(2,'0');document.getElementById('seconds').textContent=String(Math.floor(t/1000)%60).padStart(2,'0')}tick();setInterval(tick,1000);
-for(let i=0;i<24;i++){let s=document.createElement('i');s.textContent=['♡','✦','♥','✿','୨୧'][i%5];s.style.left=Math.random()*100+'%';s.style.animationDelay=-Math.random()*15+'s';s.style.animationDuration=10+Math.random()*12+'s';s.style.fontSize=14+Math.random()*16+'px';document.getElementById('floaties').append(s)}
-document.getElementById('begin').onclick=()=>{['story','last','footer'].forEach(id=>document.getElementById(id).hidden=false);document.getElementById('story').scrollIntoView({behavior:'smooth'})};
-</script></body></html>
+
+// OPEN THE SURPRISE
+document.getElementById("begin").addEventListener("click", () => {
+
+  document.getElementById("story").hidden = false;
+  document.getElementById("memories").hidden = false;
+  document.getElementById("last").hidden = false;
+  document.getElementById("footer").hidden = false;
+
+  document.getElementById("story").scrollIntoView({
+    behavior: "smooth"
+  });
+
+});
+
+// OPEN PHOTO LETTERS
+document.querySelectorAll(".memory").forEach(card => {
+
+  card.addEventListener("click", () => {
+
+    const index = Number(card.dataset.letter);
+
+    document.getElementById("letterTitle").textContent =
+      letters[index].title;
+
+    document.getElementById("letterText").textContent =
+      letters[index].text;
+
+    document.getElementById("letterModal").style.display = "flex";
+
+  });
+
+});
+
+// CLOSE LETTER
+function closeLetter() {
+
+  document.getElementById("letterModal").style.display = "none";
+
+}
+
+document.getElementById("closeLetter").addEventListener(
+  "click", closeLetter
+);
+
+document.getElementById("letterModal").addEventListener(
+  "click", event => {
+
+    if (event.target.id === "letterModal") {
+      closeLetter();
+    }
+
+  }
+);
+
+// RELATIONSHIP TIMER
+const startDate = new Date("2025-11-17T16:38:00+05:30");
+
+function updateTimer() {
+
+  const now = new Date();
+  let difference = Math.max(0, now - startDate);
+
+  const days = Math.floor(difference / 86400000);
+  difference %= 86400000;
+
+  const hours = Math.floor(difference / 3600000);
+  difference %= 3600000;
+
+  const minutes = Math.floor(difference / 60000);
+  difference %= 60000;
+
+  const seconds = Math.floor(difference / 1000);
+
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent = hours;
+  document.getElementById("minutes").textContent = minutes;
+  document.getElementById("seconds").textContent = seconds;
+
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+
+// FLOATING HEARTS
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.textContent = ["♡", "💗", "💕", "🌸"][
+    Math.floor(Math.random() * 4)
+  ];
+
+  heart.style.left = Math.random() * 100 + "vw";
+
+  heart.style.animationDuration =
+    (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 10000);
+
+}
+
+setInterval(createHeart, 900);
+
+</script>
+
+</body>
+</html>
