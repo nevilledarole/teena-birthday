@@ -307,7 +307,7 @@ footer {
       Made with love, by Neville.
     </p>
 
-    <button class="btn" id="begin">
+    <button class="btn" id="begin" type="button" onclick="openSurprise()">
       Open your little surprise 💌
     </button>
 
@@ -571,18 +571,29 @@ From Neville ♡`
 ];
 
 // OPEN THE SURPRISE
-document.getElementById("begin").addEventListener("click", () => {
+// The button calls this function directly, so it does not depend on
+// attaching a click listener after the page has loaded.
+function openSurprise() {
+  const story = document.getElementById("story");
+  const memories = document.getElementById("memories");
+  const last = document.getElementById("last");
+  const footer = document.getElementById("footer");
 
-  document.getElementById("story").hidden = false;
-  document.getElementById("memories").hidden = false;
-  document.getElementById("last").hidden = false;
-  document.getElementById("footer").hidden = false;
+  if (!story || !memories || !last || !footer) {
+    alert("The surprise could not load. Please refresh the page and try again.");
+    return;
+  }
 
-  document.getElementById("story").scrollIntoView({
-    behavior: "smooth"
+  story.hidden = false;
+  memories.hidden = false;
+  last.hidden = false;
+  footer.hidden = false;
+
+  // Move the page to the newly revealed story.
+  requestAnimationFrame(() => {
+    story.scrollIntoView({ behavior: "smooth", block: "start" });
   });
-
-});
+}
 
 // OPEN PHOTO LETTERS
 document.querySelectorAll(".memory").forEach(card => {
